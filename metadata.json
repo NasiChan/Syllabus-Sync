@@ -1,0 +1,5 @@
+{
+  "name": "Syllabus Sync",
+  "description": "Upload your course syllabuses to automatically extract exam dates, deadlines, and events, then sync them to your calendar.",
+  "requestFramePermissions": []
+}
